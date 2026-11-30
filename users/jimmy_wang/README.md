@@ -1,4 +1,4 @@
-# jimmy_wang 啟用技能清單 (Version: 1.0.1794378569)
+# jimmy_wang 啟用技能清單 (Version: 1.0.1796017418)
 
 - `how-to-use-sc-team-skills`: How to Use SC Team Skills
 - `internal-general`: Internal General knowledge (Personal Plugin MCP included)
