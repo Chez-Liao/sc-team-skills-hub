@@ -2,7 +2,7 @@
 name: how-to-use-sc-team-skills
 description: 使用 Sercomm Team Skill Hub、安裝與更新 Devin team-skills Plugin、驗證同步或排除安裝問題時使用。
 ---
-# How to Use SC Team Skills
+# How to Use S-Hub
 
 ## 日常使用
 1. 登入 Team Skill Hub。
