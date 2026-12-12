@@ -1,4 +1,4 @@
-# edward_yang 啟用技能清單 (Version: 1.0.1796627032)
+# edward_yang 啟用技能清單 (Version: 1.0.1797054277)
 
 - `how-to-use-sc-team-skills`: How to Use S-Hub
 - `internal-general`: Internal General knowledge (Personal Plugin MCP included)
