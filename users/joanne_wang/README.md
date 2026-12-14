@@ -1,6 +1,6 @@
-# joanne_wang 啟用技能清單 (Version: 1.0.1795761626)
+# joanne_wang 啟用技能清單 (Version: 1.0.1797230257)
 
-- `how-to-use-sc-team-skills`: How to Use SC Team Skills
+- `how-to-use-sc-team-skills`: How to Use S-Hub
 - `internal-general`: Internal General knowledge (Personal Plugin MCP included)
 - `internal-networking`: Internal Networking knowledge (Personal Plugin MCP included)
 - `internal-security`: Internal Security knowledge (Personal Plugin MCP included)
