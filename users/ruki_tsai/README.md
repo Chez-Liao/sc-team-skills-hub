@@ -1,6 +1,6 @@
-# ruki_tsai 啟用技能清單 (Version: 1.0.1794378584)
+# ruki_tsai 啟用技能清單 (Version: 1.0.1797304218)
 
-- `how-to-use-sc-team-skills`: How to Use SC Team Skills
+- `how-to-use-sc-team-skills`: How to Use S-Hub
 - `internal-general`: Internal General knowledge (Personal Plugin MCP included)
 - `internal-networking`: Internal Networking knowledge (Personal Plugin MCP included)
 - `internal-security`: Internal Security knowledge (Personal Plugin MCP included)
